@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+html,body{margin:0;background:#000;color:#F5F1E6;font-family:Montserrat,system-ui,sans-serif}
+main{max-width:440px;min-height:100vh;margin:0 auto;padding:28px 20px 32px;display:flex;flex-direction:column;align-items:center}
+.logo{width:100%;max-width:360px;height:auto;display:block}
+.kicker{margin:16px 0 2px;font-size:12px;font-weight:700;letter-spacing:.2em;color:#D4AF37}
+h1{margin:0;font-family:'Playfair Display',Georgia,serif;font-size:32px;line-height:1.15;text-align:center}
+.rule{width:60px;height:2px;background:#D4AF37;margin:16px 0 18px}
+nav{width:100%;display:flex;flex-direction:column;gap:10px}
+.btn{display:flex;align-items:center;gap:14px;min-height:56px;padding:0 18px;border-radius:12px;border:1px solid rgba(212,175,55,.55);background:rgba(255,255,255,.03);color:#F5F1E6;font-size:16px;font-weight:700;text-decoration:none;transition:background .15s}
+.btn:hover,.btn:focus-visible{background:rgba(212,175,55,.12)}
+.btn:focus-visible{outline:2px solid #E9C46A;outline-offset:2px}
+.btn svg{width:22px;height:22px;flex-shrink:0;fill:none;stroke:#E9C46A;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn.primary{background:#D4AF37;border-color:#D4AF37;color:#000}
+.btn.primary:hover,.btn.primary:focus-visible{background:#E9C46A}
+.btn.primary svg{stroke:#000}
+.addr{margin:22px 0 0;font-size:13px;line-height:1.5;color:#BFB8A8;text-align:center}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
